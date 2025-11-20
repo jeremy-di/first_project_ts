@@ -1,0 +1,16 @@
+{
+    "compilerOptions": {
+        // Emplacement des fichier js
+        "outDir": "dist",
+        // version récente de EcmaScript
+        "target": "es2024",
+        // n'autorise pas les erreurs de typo par exemple
+        "noEmitOnError": true,
+        // Mode strict
+        "strict": true
+    },
+    // Emplacement des fichiers ts
+    "files": [
+        "src/app.ts"
+    ]
+}
